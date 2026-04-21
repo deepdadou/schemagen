@@ -1,0 +1,30 @@
+{
+  "name": "@mazhu/schemagen",
+  "version": "1.0.0",
+  "description": "Database migration CLI - generate schemas from JSON/TypeScript",
+  "main": "dist/index.js",
+  "bin": {
+    "schemagen": "./bin/schemagen.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["database", "migration", "schema", "postgres", "mysql", "sqlite"],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "dotenv": "^16.3.1",
+    "pg": "^8.11.3",
+    "mysql2": "^3.6.5",
+    "better-sqlite3": "^9.2.2",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.6",
+    "@types/pg": "^8.10.9",
+    "@types/better-sqlite3": "^7.6.8"
+  }
+}
